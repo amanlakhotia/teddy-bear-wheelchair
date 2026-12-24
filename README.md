@@ -2,11 +2,11 @@
 First-year engineering design project involving the design and construction of a motorized teddy bear wheelchair, integrating Arduino electronics and accessibility-focused design.
 ## Front View
 
-![TBWC Prototype](images/IMG_6061.jpg)
+![TBWC Prototype](images/IMG_6061.JPG)
 
 ## Side View
 
-![Arduino Electronics](images/IMG_6058.jpg)
+![Arduino Electronics](images/IMG_6058.JPG)
 
 ## Project Demonstration
 
