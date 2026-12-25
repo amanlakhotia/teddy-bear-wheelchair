@@ -11,5 +11,5 @@ First-year engineering design project involving the design and construction of a
 ## Project Demonstration
 
 The video below demonstrates the wheelchair's movement and recycling delivery mechanism.
-https://drive.google.com/drive/u/0/folders/1KAmG3LDh67uOsF6Z6Khn6eapY__5si1l
+https://drive.google.com/file/d/1LlO9mrpid6y0LzwfQ1yNDBnqMflzJ1Rq/view
 
